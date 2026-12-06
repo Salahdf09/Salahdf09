@@ -42,8 +42,8 @@
 
 ### Backend
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,prisma" alt="backend" />
-</p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,prisma,php" alt="backend" />
+</p> 
 
 ### Databases
 <p align="left">
