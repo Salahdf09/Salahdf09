@@ -5,7 +5,7 @@
 
 <!-- Typing animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=06B6D4&center=true&vCenter=true&width=600&lines=Student+at+ESI+Algiers;Full+Stack+Web+Developer;Building+things+with+JavaScript;Always+learning+something+new" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=06B6D4&center=true&vCenter=true&width=600&lines=Student+at+ESI+Algiers;Full+Stack+Web+Developer;Building+things+with+JavaScript+and+Python;Wildfire+intelligence+%40+Eclipsa+OEW;Always+learning+something+new" alt="typing" />
 </p>
 
 <!-- Badges -->
@@ -26,7 +26,7 @@
 | **Name** | Salah |
 | **Role** | Full Stack Web Developer |
 | **School** | ESI Algiers (École nationale Supérieure d'Informatique) |
-| **Current Focus** | Building full-stack web apps with JavaScript |
+| **Current Focus** | Full-stack web apps (React, Node.js) and geospatial Python backends |
 | **Available For** | Freelance and Collaborations |
 
 </div>
@@ -37,12 +37,12 @@
 
 ### Frontend
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" alt="frontend" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,tailwind" alt="frontend" />
 </p>
 
 ### Backend
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,python" alt="backend" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,prisma" alt="backend" />
 </p>
 
 ### Databases
@@ -63,6 +63,8 @@
 
 | Project | Description | Stack |
 |---|---|---|
+| [**Eclipsa Orbital Earth-Watch (FORESTGUARD)**](https://github.com/that1mfyanis/Eclipsa-OEW) | Wildfire intelligence platform: geospatial data pipeline, fire-spread and time-to-impact modelling, explainable alerts, simulated drone missions with live telemetry, and a GIS command-center dashboard (team project) | Python, FastAPI, Next.js, Leaflet, Tailwind |
+| [**ikey.**](https://github.com/Salahdf09/Ikey-jewelry) | Full e-commerce shop for a handmade jewelry brand: storefront, cart, cash-on-delivery checkout across Algerian wilayas, admin back-office and order email notifications | React, Vite, Tailwind, Node.js, Express, PostgreSQL, Prisma |
 | [**Prediction-web-site**](https://github.com/Salahdf09/Prediction-web-site) | A web app for predictions | JavaScript |
 
 </div>
