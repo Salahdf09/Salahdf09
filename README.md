@@ -1,4 +1,14 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Salah Eddine Derfouf</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=200&section=header&text=Salah%20Eddine%20Derfouf&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Web%20Developer%20%C2%B7%20ESI%20Algiers&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Salah Eddine Derfouf" />
+
+<p align="center">
+  <a href="https://derfouf-salah.vercel.app/"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Full+Stack+Web+Developer+%F0%9F%92%BB;Engineering+meets+design+%E2%9C%A8;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+FastAPI;Open+to+freelance+work+%F0%9F%9A%80" alt="Typing intro" /></a>
+</p>
+
+<p align="center">
+  <a href="https://derfouf-salah.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-derfouf--salah.vercel.app-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/salah-eddine-derfouf-48296832b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Salahdf09&color=58a6ff&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
