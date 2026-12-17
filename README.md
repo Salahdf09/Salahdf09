@@ -16,21 +16,7 @@
 | **MAFAZ Academy**<br><sub>Web Application · EdTech</sub><br><sub>[Live demo](https://mafaz-eduction.com)</sub> | A bilingual (Arabic / English) learning platform with separate spaces for students, teachers and admins, and course access through codes. | Next.js, TypeScript, Tailwind CSS, Drizzle ORM, PostgreSQL, Framer Motion |
 | **Student Prediction & Orientation**<br><sub>Web Application · AI · Team project</sub><br><sub>[GitHub](https://github.com/Salahdf09/Prediction-web-site)</sub> | A full-stack web app that predicts students' results from their trimester grades and supports orientation, with spaces for students, parents, schools and admins. | React, Vite, FastAPI, SQLAlchemy, PostgreSQL, scikit-learn |
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=salahdf09"><img src="https://www.gitskins.com/api/section/stats?username=salahdf09&theme=github-dark&mode=dark" alt="salahdf09's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=salahdf09&theme=nightowl&hide_border=true&cache_seconds=86400" alt="salahdf09's GitHub Streak" width="49%" />
-</p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=salahdf09&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=salahdf09&theme=github-dark&mode=dark" alt="_df_salah's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=salahdf09&theme=github-dark&mode=dark" alt="salahdf09's Activity Graph" />
-</p>
 
 ## 🛠️ Languages & Tools
 
