@@ -46,3 +46,18 @@
 </div>
 
 <p align="center"><sub>_df_salah · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=salahdf09">GitSkins</a></sub></p>
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=salahdf09"><img src="https://www.gitskins.com/api/section/stats?username=salahdf09&theme=github-dark&mode=dark" alt="salahdf09's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=salahdf09&theme=nightowl&hide_border=true&cache_seconds=86400" alt="salahdf09's GitHub Streak" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=salahdf09&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=salahdf09&theme=github-dark&mode=dark" alt="_df_salah's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=salahdf09&theme=github-dark&mode=dark" alt="salahdf09's Activity Graph" />
+</p>
