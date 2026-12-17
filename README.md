@@ -62,6 +62,15 @@
   <img src="https://www.gitskins.com/api/section/heatmap?username=salahdf09&theme=github-dark&mode=dark" alt="salahdf09's Activity Graph" width="100%" />
 </p>
 
+## 🐍 Contribution Snake
+<p align="center"><sub>Every push feeds the snake. It eats my contribution graph and redraws itself every 12 hours.</sub></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Salahdf09/Salahdf09/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Salahdf09/Salahdf09/output/github-snake.svg" />
+  <img alt="Snake eating Salah's contribution graph" src="https://raw.githubusercontent.com/Salahdf09/Salahdf09/output/github-snake-dark.svg" width="100%" />
+</picture>
+
 ## 🔗 Connect with Me
 <p align="center"><a href="https://www.linkedin.com/in/salah-eddine-derfouf-48296832b/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:os_derfouf@esi.dz"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
