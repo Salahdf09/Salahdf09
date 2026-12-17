@@ -3,13 +3,6 @@
 <p align="center">
   <a href="https://derfouf-salah.vercel.app/"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Full+Stack+Web+Developer+%F0%9F%92%BB;Engineering+meets+design+%E2%9C%A8;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+FastAPI;Open+to+freelance+work+%F0%9F%9A%80" alt="Typing intro" /></a>
 </p>
-
-<p align="center">
-  <a href="https://derfouf-salah.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-derfouf--salah.vercel.app-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/salah-eddine-derfouf-48296832b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Salahdf09&color=58a6ff&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
-
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
