@@ -42,32 +42,30 @@
 > ## Tools
 <p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://api.iconify.design/mdi/github.svg?color=%238b949e" alt="GitHub" title="GitHub" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /></p>
 
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/salah-eddine-derfouf-48296832b/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:os_derfouf@esi.dz"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=salahdf09&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=salahdf09&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=salahdf09&theme=github-dark&mode=dark" />
-</picture>
-
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>_df_salah · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=salahdf09">GitSkins</a></sub></p>
-## 📊 GitHub Stats & Trophies
+## 🏆 GitHub Trophies
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=salahdf09"><img src="https://www.gitskins.com/api/section/stats?username=salahdf09&theme=github-dark&mode=dark" alt="salahdf09's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=salahdf09&theme=nightowl&hide_border=true&cache_seconds=86400" alt="salahdf09's GitHub Streak" width="49%" />
+  <img src="https://github-trophies.vercel.app/?username=Salahdf09&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Salah's GitHub Trophies" width="100%" />
+</p>
+
+## 📊 GitHub Stats
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=salahdf09&theme=github-dark&mode=dark" alt="salahdf09's GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=salahdf09&theme=tokyonight&hide_border=true&background=0D1117&cache_seconds=86400" alt="salahdf09's GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=salahdf09&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=salahdf09&theme=github-dark&mode=dark" alt="_df_salah's GitHub Trophies" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=salahdf09&theme=github-dark&mode=dark" alt="salahdf09's Activity Graph" width="100%" />
 </p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=salahdf09&theme=github-dark&mode=dark" alt="salahdf09's Activity Graph" />
-</p>
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/salah-eddine-derfouf-48296832b/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:os_derfouf@esi.dz"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=120&section=footer" width="100%" alt="" />
+
+<p align="center"><sub>_df_salah · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=salahdf09">GitSkins</a></sub></p>
