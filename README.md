@@ -43,7 +43,7 @@
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=salahdf09&theme=github-dark&mode=dark" alt="salahdf09's GitHub Stats" width="49%" />
+  <img src="https://raw.githubusercontent.com/Salahdf09/Salahdf09/output/stats.svg" alt="salahdf09's GitHub Stats" width="49%" />
   <img src="https://streak-stats.demolab.com/?user=salahdf09&theme=tokyonight&hide_border=true&background=0D1117&cache_seconds=86400" alt="salahdf09's GitHub Streak" width="49%" />
 </p>
 
