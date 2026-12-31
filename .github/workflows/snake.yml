@@ -1,4 +1,4 @@
-name: Update contribution snake and activity card
+name: Update contribution snake and stats cards
 
 on:
   schedule:
@@ -27,30 +27,35 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#58a6ff&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
 
-      - name: Save a fresh copy of the activity card
+      - name: Save fresh copies of the GitSkins cards
         run: |
-          mkdir -p "$RUNNER_TEMP/card"
-          new="$RUNNER_TEMP/card/new.svg"
-          valid() { grep -q '</svg>' "$1" && grep -qE '[0-9,]+ contributions' "$1"; }
+          valid() { grep -q '</svg>' "$1" && grep -qi 'contributions' "$1"; }
 
-          # The changing "t" value skips old copies cached by GitSkins
-          if curl -fsSL --retry 3 --max-time 30 -o "$new" \
-              "https://www.gitskins.com/api/section/heatmap?username=${GITHUB_REPOSITORY_OWNER,,}&theme=github-dark&mode=dark&t=$(date +%s)" \
-              && valid "$new"; then
-            echo "Downloaded a fresh card"
-          else
-            echo "::warning::GitSkins gave no valid card, keeping the previous one"
-            curl -fsSL --retry 3 --max-time 30 -o "$new" \
-              "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/output/activity.svg"
-            valid "$new"
-          fi
-          sudo cp "$new" dist/activity.svg
+          # save_card <GitSkins section> <file name>
+          save_card() {
+            local new="$RUNNER_TEMP/$2"
+            # The changing "t" value skips old copies cached by GitSkins
+            if curl -fsSL --retry 3 --max-time 30 -o "$new" \
+                "https://www.gitskins.com/api/section/$1?username=${GITHUB_REPOSITORY_OWNER,,}&theme=github-dark&mode=dark&t=$(date +%s)" \
+                && valid "$new"; then
+              echo "Downloaded a fresh $2"
+            else
+              echo "::warning::GitSkins gave no valid $2, keeping the previous one"
+              curl -fsSL --retry 3 --max-time 30 -o "$new" \
+                "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/output/$2"
+              valid "$new"
+            fi
+            sudo cp "$new" "dist/$2"
+          }
+
+          save_card heatmap activity.svg
+          save_card stats stats.svg
 
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
-          commit_message: Update contribution snake and activity card
+          commit_message: Update contribution snake and stats cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
