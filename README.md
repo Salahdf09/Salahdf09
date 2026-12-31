@@ -52,11 +52,11 @@
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=salahdf09&theme=github-dark&mode=dark" alt="salahdf09's Activity Graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/Salahdf09/Salahdf09/output/activity.svg" alt="salahdf09's Activity Graph" width="100%" />
 </p>
 
 ## 🐍 Contribution Snake
-<p align="center"><sub>Every push feeds the snake. It eats my contribution graph and redraws itself every 12 hours.</sub></p>
+<p align="center"><sub>Every push feeds the snake. It eats my contribution graph and redraws itself every hour.</sub></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Salahdf09/Salahdf09/output/github-snake-dark.svg" />
